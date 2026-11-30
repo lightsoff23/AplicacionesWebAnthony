@@ -1,4 +1,4 @@
-# UD2. Gestió d'arxius web · Pràctica G1
+# UD2. Gestió d'arxius web · Pràctica G3
 **Alumne/a:** Anthony Hernandez 
 
 ## 1. Variació
@@ -6,26 +6,35 @@
 - Projecte:
 - Adreça de la MV:
 
-## 2. Pràctica: Pràctica G0 · Preparar la MV: instal·lar Docker Engine
+## 2. Pràctica: Pràctica G3 
 amb Compose (30 min)
 (ordres i les seues eixides)
 
-Al diari: L'eixida de sudo curl -fsSL
-https://download.docker.com/linux/ubuntu/.... 
-![Captura 1](capturas/1)
-Al diari: L'eixida de sudo systemctl status docker --no-pager
-![Captura 2 docker](capturas/2.docker)
-Al diari: L'eixida de docker run --rm hello-world.![Captura 3 hello world](capturas/3.helloworld)
+Captura del diàleg de compartició amb el grup i el permís aplicat
+(G3_pas1.png)
+![Captura 1](capturas/1.G3)
+
+Captura de la prova de l'altre usuari: una acció permesa i una de
+denegada 
+
+![Captura 2](capturas/2.G3)
+![Captura 3 hello world](capturas/3.G3)
+
+Captura de la configuració de l'enllaç (contrasenya i caducitat)
+
+![Captura 3 hello world](capturas/4.G3)
+
+
+ Captures de la configuració de permisos i de la prova amb l'altre usuari;
+anota al diari què ha fallat i per què.
+![Captura 3 hello world](capturas/5.G3)
+
+
 
 ## 3. Errors i com els he resolt
 (missatge d'error real i solució)
 
 ## 4. Respostes
-Al diari: Captures de docker --version, docker compose version i hello-world.
-Pregunta: què diferència docker run de docker compose up?
-
----Docker run sirve para ejecutar un contenedor individual, mientras que Docker Compose up permite ejecutar varios contenedores a la vez.----
-
 
 ## 5. Estat final
 (eixida de docker compose ps)
